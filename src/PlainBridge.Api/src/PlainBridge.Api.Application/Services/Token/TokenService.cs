@@ -9,8 +9,7 @@ using System.Text;
 namespace PlainBridge.Api.Application.Services.Token;
 
 public class TokenService(ILogger<TokenService> _logger, HybridCache _hybridCache) : ITokenService
-{
-     
+{     
     public JwtSecurityToken ParseToken(string token)
     {
         var handler = new JwtSecurityTokenHandler();
